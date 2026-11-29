@@ -1,3 +1,8 @@
+## Interactive Dashboard (Tableau Public)
+
+Explore the live interactive dashboard on **[Tableau Public]([https://public.tableau.com/app/profile/link-ul-tau](https://public.tableau.com/app/profile/alexandra.nica/viz/AirlinePricingPassengerSegmentationAnalytics/Dashboard1?publish=yes))** to filter airline revenues, dynamic pricing curves, Gradient Boosting predictions, and K-Means passenger segments.
+
+![Tableau Interactive Dashboard](docs/tableau_dashboard.png)
 # Airline Reservation & Flight Operations Database (Oracle SQL)
 
 ![Oracle SQL](https://img.shields.io/badge/Database-Oracle%20SQL-F80000?style=flat&logo=oracle&logoColor=white)
