@@ -1,10 +1,3 @@
-## Interactive Dashboard (Tableau Public)
-
-Explore the live interactive dashboard on **[Tableau Public]([https://public.tableau.com/app/profile/link-ul-tau](https://public.tableau.com/app/profile/alexandra.nica/viz/AirlinePricingPassengerSegmentationAnalytics/Dashboard1?publish=yes))** to filter airline revenues, dynamic pricing curves, Gradient Boosting predictions, and K-Means passenger segments.
-
-![Tableau Interactive Dashboard](docs/tableau_dashboard.png)
-# Airline Reservation & Flight Operations Database (Oracle SQL)
-
 ![Oracle SQL](https://img.shields.io/badge/Database-Oracle%20SQL-F80000?style=flat&logo=oracle&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=flat)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat)
@@ -24,6 +17,12 @@ A relational database system designed in **Oracle SQL** to manage airline compan
 * **`flights`**: Tracks schedules, seat capacity, operational statuses (`Scheduled`, `Boarding`, `Departed`, `Landed`, `Cancelled`, `Delayed`), and prevents duplicate flight numbers on the same date.
 * **`tickets`**: Connects passengers to flights while validating seat formats, fare tiers, baggage allowances, and seat uniqueness.
 
+---
+## Interactive Dashboard (Tableau Public)
+
+Explore the live interactive dashboard on **[Tableau Public](https://public.tableau.com/app/profile/alexandra.nica)** to filter airline revenues, dynamic pricing curves, Gradient Boosting predictions, and K-Means passenger segments.
+
+![Tableau Interactive Dashboard](docs/tableau_dashboard.png)
 ---
 
 ## Business Rules Enforced at Schema Level
